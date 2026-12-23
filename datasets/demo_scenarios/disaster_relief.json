@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "scenario_id": "disaster_relief",
+  "title": "Disaster Relief",
+  "tagline": "Strict 12 vs 10 capacity shortfall, priority-aware partial dispatch, then 2-unit reserve recovery",
+  "description": "Synthetic two-depot relief drop with Mandatory (4, 2), High (4), and Standard (2) orders against trucks of capacity 6 and 4. Shows the strict shortfall, opt-in partial service omitting Standard, and full coverage after explicitly adding a 2-unit reserve vehicle.",
+  "synthetic": true,
+  "distance_mode": "planar_km",
+  "offline_ready": true,
+  "reproducible_event": {
+    "kind": "capacity_shortfall_recovery",
+    "steps": ["strict", "partial", "with_reserve"],
+    "reserve_vehicle_id": "DR-RES",
+    "reserve_capacity": 2,
+    "default_reserve_depot_id": "DR-D2"
+  },
+  "depots": [
+    {
+      "id": "DR-D1",
+      "name": "North Relief Hub",
+      "x": 0.0,
+      "y": 0.0,
+      "address": "Synthetic grid origin"
+    },
+    {
+      "id": "DR-D2",
+      "name": "South Relief Hub",
+      "x": 12.0,
+      "y": 0.0,
+      "address": "Synthetic east hub"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "DR-VEH-1",
+      "vehicle_number": "DR-V1",
+      "depot_id": "DR-D1",
+      "capacity": 6,
+      "fuel_efficiency": 5.0,
+      "cost_per_km": 20.0,
+      "powertrain": "conventional",
+      "available_range_km": null,
+      "reserve_range_km": 0.0
+    },
+    {
+      "id": "DR-VEH-2",
+      "vehicle_number": "DR-V2",
+      "depot_id": "DR-D2",
+      "capacity": 4,
+      "fuel_efficiency": 6.0,
+      "cost_per_km": 18.0,
+      "powertrain": "conventional",
+      "available_range_km": null,
+      "reserve_range_km": 0.0
+    }
+  ],
+  "reserve_vehicle": {
+    "id": "DR-VEH-RES",
+    "vehicle_number": "DR-RES",
+    "depot_id": "DR-D2",
+    "capacity": 2,
+    "fuel_efficiency": 8.0,
+    "cost_per_km": 15.0,
+    "powertrain": "conventional",
+    "available_range_km": null,
+    "reserve_range_km": 0.0
+  },
+  "customers": [
+    {
+      "id": "DR-M1",
+      "name": "Hospital Alpha",
+      "x": 2.0,
+      "y": 1.0,
+      "demand": 4,
+      "priority": "mandatory"
+    },
+    {
+      "id": "DR-M2",
+      "name": "Clinic Beta",
+      "x": 10.0,
+      "y": 1.0,
+      "demand": 2,
+      "priority": "mandatory"
+    },
+    {
+      "id": "DR-H1",
+      "name": "Shelter Gamma",
+      "x": 3.0,
+      "y": -2.0,
+      "demand": 4,
+      "priority": "high"
+    },
+    {
+      "id": "DR-S1",
+      "name": "Supply Point Delta",
+      "x": 11.0,
+      "y": -2.0,
+      "demand": 2,
+      "priority": "standard"
+    }
+  ]
+}

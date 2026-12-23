@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: routeiq-demo
+    runtime: python
+    plan: free
+    region: singapore
+    autoDeployTrigger: off
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn app.production:app --app-dir backend --host 0.0.0.0 --port $PORT --workers 1 --limit-concurrency 24
+    healthCheckPath: /api/health

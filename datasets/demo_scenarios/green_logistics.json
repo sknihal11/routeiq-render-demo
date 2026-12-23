@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "scenario_id": "green_logistics",
+  "title": "Green Logistics",
+  "tagline": "Mixed EV & diesel fleet showing why an 8 km outbound trip breaks a 15 km round-trip EV budget",
+  "description": "Synthetic coordinate-line fleet with one EV (18 km available − 3 km reserve = 15 km usable distance budget) and one conventional truck. Demonstrates why the 8 km order (16 km round trip) exceeds the EV budget by 1,000 m while the 5 km order (10 km round trip) fits cleanly.",
+  "synthetic": true,
+  "distance_mode": "planar_km",
+  "offline_ready": true,
+  "reproducible_event": {
+    "kind": "ev_range_comparison",
+    "modes": ["mixed", "ev_only"]
+  },
+  "depots": [
+    {
+      "id": "GL-D1",
+      "name": "Central Green Hub",
+      "x": 0.0,
+      "y": 0.0,
+      "address": "Synthetic corridor origin (0 km)"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "GL-VEH-EV1",
+      "vehicle_number": "GL-EV1",
+      "depot_id": "GL-D1",
+      "capacity": 10,
+      "fuel_efficiency": 6.0,
+      "cost_per_km": 12.0,
+      "powertrain": "ev",
+      "available_range_km": 18.0,
+      "reserve_range_km": 3.0
+    },
+    {
+      "id": "GL-VEH-DSL1",
+      "vehicle_number": "GL-DSL1",
+      "depot_id": "GL-D1",
+      "capacity": 10,
+      "fuel_efficiency": 5.0,
+      "cost_per_km": 20.0,
+      "powertrain": "conventional",
+      "available_range_km": null,
+      "reserve_range_km": 0.0
+    }
+  ],
+  "customers": [
+    {
+      "id": "GL-C-NEAR",
+      "name": "Near Corridor Drop (5 km)",
+      "x": 5.0,
+      "y": 0.0,
+      "demand": 6,
+      "priority": "mandatory"
+    },
+    {
+      "id": "GL-C-FAR",
+      "name": "Far Corridor Drop (8 km)",
+      "x": 8.0,
+      "y": 0.0,
+      "demand": 6,
+      "priority": "mandatory"
+    }
+  ]
+}

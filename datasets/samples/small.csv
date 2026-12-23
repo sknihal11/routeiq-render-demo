@@ -1,0 +1,13 @@
+id,kind,x,y,demand
+D1,depot,20.0,25.0,0
+D2,depot,80.0,75.0,0
+C1,customer,18.7,23.44,13
+C2,customer,80.16,79.93,8
+C3,customer,11.56,7.98,7
+C4,customer,78.07,73.77,7
+C5,customer,22.09,35.47,5
+C6,customer,66.76,69.64,22
+C7,customer,11.4,29.76,13
+C8,customer,60.62,44.8,10
+C9,customer,54.61,49.3,9
+C10,customer,42.89,51.58,8

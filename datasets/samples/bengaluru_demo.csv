@@ -1,0 +1,24 @@
+id,kind,name,latitude,longitude,demand
+D1,depot,Yeshwanthpur Hub (Synthetic),13.0285,77.5409,0
+D2,depot,Whitefield Hub (Synthetic),12.9698,77.7499,0
+D3,depot,Electronic City Hub (Synthetic),12.8452,77.6602,0
+C01,customer,Malleshwaram Retail,13.0031,77.5643,14
+C02,customer,Rajajinagar Market,12.9916,77.5553,18
+C03,customer,Hebbal Business Park,13.0358,77.5970,22
+C04,customer,Yelahanka New Town,13.1007,77.5963,16
+C05,customer,Vijayanagar Store,12.9719,77.5302,12
+C06,customer,MG Road Outlet,12.9756,77.6066,20
+C07,customer,Ulsoor Mart,12.9817,77.6285,11
+C08,customer,Indiranagar 100ft Rd,12.9784,77.6408,19
+C09,customer,KR Puram Depot Point,13.0086,77.6959,24
+C10,customer,Marathahalli Bridge,12.9591,77.6974,21
+C11,customer,ITPL Main Gate,12.9856,77.7361,15
+C12,customer,Bellandur EcoSpace,12.9279,77.6762,25
+C13,customer,Sarjapur Road Junction,12.9121,77.6844,17
+C14,customer,Koramangala 4th Block,12.9352,77.6245,16
+C15,customer,HSR Layout Sector 2,12.9116,77.6474,20
+C16,customer,BTM Layout 2nd Stage,12.9166,77.6101,13
+C17,customer,Jayanagar 4th Block,12.9250,77.5938,15
+C18,customer,Basavanagudi Circle,12.9422,77.5738,10
+C19,customer,JP Nagar 6th Phase,12.8914,77.5858,18
+C20,customer,Bannerghatta Rd South,12.8732,77.5976,22

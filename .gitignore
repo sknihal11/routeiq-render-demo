@@ -1,0 +1,10 @@
+backend/data/
+*.db*
+*.sqlite*
+__pycache__/
+*.py[cod]
+.env*
+.venv/
+node_modules/
+*.log
+*.map

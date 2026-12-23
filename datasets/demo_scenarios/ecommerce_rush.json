@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "scenario_id": "ecommerce_rush",
+  "title": "E-Commerce Rush",
+  "tagline": "Two-depot time-window rush with runtime-selected blocked leg or simulated delay reroute",
+  "description": "Synthetic two-depot urban rush with delivery windows and 10-minute service stops across 6 orders (4 stops on the West route). Picks a future directed leg from the actual solved route at runtime and runs a real blocked-connection, delay, or cancellation replan.",
+  "synthetic": true,
+  "distance_mode": "planar_km",
+  "offline_ready": true,
+  "vehicle_capacity": 40,
+  "assumed_speed_kmh": 40.0,
+  "dispatch_start_minutes": 480,
+  "reproducible_event": {
+    "kind": "runtime_route_disruption",
+    "default_event_type": "blocked_connection",
+    "block_reverse_direction": true,
+    "delay_minutes": 45.0,
+    "fallback_event_type": "customer_cancellation"
+  },
+  "depots": [
+    {
+      "id": "EC-D1",
+      "name": "West Fulfillment Hub",
+      "x": 0.0,
+      "y": 0.0,
+      "operating_hours_start": 480,
+      "operating_hours_end": 1080,
+      "address": "Synthetic west depot"
+    },
+    {
+      "id": "EC-D2",
+      "name": "East Fulfillment Hub",
+      "x": 16.0,
+      "y": 0.0,
+      "operating_hours_start": 480,
+      "operating_hours_end": 1080,
+      "address": "Synthetic east depot"
+    }
+  ],
+  "customers": [
+    {
+      "id": "EC-C1",
+      "name": "Sector 1 Drop",
+      "x": 3.0,
+      "y": 2.5,
+      "demand": 8,
+      "priority": "mandatory",
+      "delivery_window_start": 480,
+      "delivery_window_end": 660,
+      "service_duration_minutes": 10
+    },
+    {
+      "id": "EC-C2",
+      "name": "Sector 2 Drop",
+      "x": 6.5,
+      "y": 2.5,
+      "demand": 8,
+      "priority": "mandatory",
+      "delivery_window_start": 480,
+      "delivery_window_end": 660,
+      "service_duration_minutes": 10
+    },
+    {
+      "id": "EC-C3",
+      "name": "Sector 3 Drop",
+      "x": 6.5,
+      "y": -2.5,
+      "demand": 8,
+      "priority": "mandatory",
+      "delivery_window_start": 480,
+      "delivery_window_end": 690,
+      "service_duration_minutes": 10
+    },
+    {
+      "id": "EC-C4",
+      "name": "Sector 4 Drop",
+      "x": 3.0,
+      "y": -2.5,
+      "demand": 8,
+      "priority": "mandatory",
+      "delivery_window_start": 480,
+      "delivery_window_end": 690,
+      "service_duration_minutes": 10
+    },
+    {
+      "id": "EC-C5",
+      "name": "East Plaza A",
+      "x": 19.0,
+      "y": 2.0,
+      "demand": 10,
+      "priority": "mandatory",
+      "delivery_window_start": 480,
+      "delivery_window_end": 690,
+      "service_duration_minutes": 10
+    },
+    {
+      "id": "EC-C6",
+      "name": "East Plaza B",
+      "x": 19.0,
+      "y": -2.0,
+      "demand": 10,
+      "priority": "mandatory",
+      "delivery_window_start": 480,
+      "delivery_window_end": 690,
+      "service_duration_minutes": 10
+    }
+  ]
+}

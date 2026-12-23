@@ -1,0 +1,5 @@
+id,kind,x,y,demand,operating_hours_start,operating_hours_end,delivery_window_start,delivery_window_end,service_duration_minutes
+D1,depot,0,0,0,480,1000,,,
+C1,customer,3,4,10,,,540,600,5
+C2,customer,6,8,8,,,630,700,5
+C3,customer,9,12,9,,,710,790,5

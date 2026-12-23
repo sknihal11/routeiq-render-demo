@@ -1,0 +1,1 @@
+import{l as e}from"./MapTiles-CbuuFLnV.js";import{St as t,bt as n}from"./index-DVOxSVLB.js";var r=t(n(),1);function i(){return e().map}function a(e){let t=i();return r.useEffect(function(){return t.on(e),function(){t.off(e)}},[t,e]),t}export{a as n,i as t};
